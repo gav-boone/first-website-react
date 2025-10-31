@@ -17,7 +17,7 @@ function App() {
         onSelectItem={handleSelectItem}
       />
       <div style={{ height: "10px" }}></div>
-      <Button color="secondary" displayText="press" onClick={handleClick} />
+      <Button color="secondary" displayText="panic" onClick={handleClick} />
     </div>
   );
 }

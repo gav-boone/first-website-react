@@ -1,8 +1,8 @@
 import { MouseEvent } from "react";
 interface Props {
+  color: string;
   displayText: string;
   onClick: () => void;
-  color: string;
 }
 const Button = ({ displayText, onClick, color }: Props) => {
   return (
