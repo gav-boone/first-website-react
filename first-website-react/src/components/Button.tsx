@@ -1,12 +1,15 @@
-import { MouseEvent } from 'react'
+import { MouseEvent } from "react";
 interface Props {
-    displayText: string;
-    onClick: (e:MouseEvent) => void
+  displayText: string;
+  onClick: () => void;
+  color: string;
 }
-const Button = ({ displayText, onClick }:Props) => {
+const Button = ({ displayText, onClick, color }: Props) => {
   return (
-    <button type="button" className="btn btn-primary" onClick={onClick}>{displayText}</button>
-  )
-}
+    <button type="button" className={"btn btn-" + color} onClick={onClick}>
+      {displayText}
+    </button>
+  );
+};
 
-export default Button
+export default Button;
