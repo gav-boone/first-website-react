@@ -6,7 +6,7 @@ interface Props {
 
 const Alert = ({children}: Props) => {
   return (
-    <div className='alert alert-danger'>{children}</div>
+    <div className='alert alert-primary'>{children}</div>
   )
 }
 
